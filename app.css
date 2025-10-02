@@ -1,0 +1,179 @@
+root {
+	margin: 0;
+	padding: 0;
+}
+
+.parent {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+	gap: 20px;
+}
+
+.firstParent {
+	position: relative;
+	display: flex;
+	width: 600px;
+	height: 590px;
+	padding: 5px;
+	align-items: flex-start;
+	border-radius: 10px;
+	flex-direction: column;
+	background-image: url('https://i5.walmartimages.com/dfw/4ff9c6c9-1390/k2-_5483b33e-3dd1-4c16-a7e2-3fa002296b0e.v1.jpg?');
+	background-size: cover;
+	cursor: pointer;
+}
+
+.firstParent:hover {
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	transform: scale(0.95);
+	transition: transform 0.3s ease;
+}
+
+.firstParent div {
+	margin: 0px;
+	padding: 0px;
+}
+
+.firstParent .first-header {
+	font-size: 20px;
+	font-weight: bold;
+	color: white;
+	padding-left: 12px;
+	margin-bottom: -70px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.firstParent .second-header {
+	font-size: 36px;
+	font-weight: bold;
+	color: white;
+	font-family: Arial, Helvetica, sans-serif;
+	padding-left: 12px;
+	margin-bottom: -20px;
+}
+
+.firstParent .shop-now {
+	padding-left: 20px;
+	text-align: center;
+}
+
+.firstParent .shop-now button {
+	width: 120px;
+	height: 40px;
+	background-color: white;
+	font-size: 16px;
+	font-weight: bold;
+	border-end-end-radius: 20px;
+	border-start-start-radius: 20px;
+	border-top-right-radius: 20px;
+	border-bottom-left-radius: 20px;
+	border: none;
+	cursor: pointer;
+	text-align: center;
+}
+
+.secondParent {
+	display: flex;
+	width: 500px;
+	height: 600px;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.secondParent .secondSubParent {
+	display: block;
+	width: 100%;
+	height: 400px;
+	margin-bottom: 10px;
+	background-image: url('https://i5.walmartimages.com/dfw/4ff9c6c9-821e/k2-_37f5f2a5-7d26-4df0-a386-5e6580ae0682.v1.jpg?');
+	background-size: cover;
+	border-radius: 10px;
+}
+
+.secondParent .secondSubParent h4 {
+	color: white;
+	font-size: 15px;
+	font-weight: bold;
+	padding-left: 16px;
+	margin-bottom: -16px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.secondParent .secondSubParent h3 {
+	color: white;
+	font-size: 22px;
+	font-weight: bold;
+	padding-left: 16px;
+	margin-bottom: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.secondParent .secondSubParent a {
+	text-decoration: underline;
+	padding: 15px;
+	color: white;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+}
+
+.secondParent .halloween {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	gap: 20px;
+}
+
+.secondParent a {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+}
+
+.secondParent h4 {
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(0, 30, 96);
+	width: 80%;
+}
+
+.secondParent .halloween .first-halloween {
+	width: 400px;
+	height: 310px;
+	background-image: url('https://i5.walmartimages.com/dfw/4ff9c6c9-bcf6/k2-_3b721c28-1fc7-400a-9727-c2dea38ca113.v1.jpg?odnHeight=342&odnWidth=248&odnBg=&odnDynImageQuality=70');
+	background-size: cover;
+	border-radius: 10px;
+	padding: 30px;
+}
+
+.secondParent .halloween .second-halloween {
+	width: 400px;
+	height: 310px;
+	background-image: url('https://i5.walmartimages.com/dfw/4ff9c6c9-64d1/k2-_08eb4731-4262-4e14-8b9c-c96a3cf59027.v1.jpg?odnHeight=342&odnWidth=248&odnBg=&odnDynImageQuality=70');
+	background-size: cover;
+	border-radius: 10px;
+	padding: 30px;
+}
+
+.thirdParent {
+	display: block;
+	width: 350px;
+	height: 600px;
+	background-image: url('https://i5.walmartimages.com/dfw/4ff9c6c9-cd0d/k2-_94d88bc5-de66-4068-bd82-d6ecece2d438.v1.jpg?odnHeight=658&odnWidth=385&odnBg=&odnDynImageQuality=70');
+	background-size: cover;
+	border-radius: 10px;
+}
+
+.thirdParent div {
+	padding: 10px;
+	width: 80%;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+}
+
+.thirdParent h4 {
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(0, 30, 96);
+	font-size: 22px;
+	margin-bottom: 15px;
+}
